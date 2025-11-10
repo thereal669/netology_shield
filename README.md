@@ -47,11 +47,11 @@
 
 ![Задание 2](https://raw.githubusercontent.com/thereal669/netology_shield/main/pics/3.jpg)
 
-`Xmas`
+`UDP`
 
 ![Задание 2](https://raw.githubusercontent.com/thereal669/netology_shield/main/pics/4.jpg)
 
-`UDP`
+`Xmas`
 
 ![Задание 2](https://raw.githubusercontent.com/thereal669/netology_shield/main/pics/5.jpg)
 
